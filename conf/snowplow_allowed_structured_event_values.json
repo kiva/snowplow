@@ -7,6 +7,8 @@
         "enable",
         "fail",
         "filter",
+        "login",
+        "register",
         "share",
         "show",
         "submit",
